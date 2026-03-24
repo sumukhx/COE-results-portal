@@ -7,7 +7,8 @@ import { Download, Printer, ArrowLeft } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-const API_URL = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const backendUrl = process.env.REACT_APP_BACKEND_URL || '';
+const API_URL = `${backendUrl}/api`;
 
 export const ResultPage = () => {
     const { token, user } = useAuth();
