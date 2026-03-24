@@ -1,0 +1,81 @@
+/* Bennett University COE Portal Styles */
+
+.App {
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+/* Animation for page transitions */
+.page-fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Table styling for results */
+.result-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.result-table th {
+    background-color: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6b7280;
+}
+
+.result-table td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.result-table tr:hover {
+    background-color: #f9fafb;
+}
+
+/* Login background */
+.login-bg {
+    background: linear-gradient(135deg, #003366 0%, #001a33 100%);
+}
+
+/* Card hover effects */
+.card-hover {
+    transition: all 0.2s ease-in-out;
+}
+
+.card-hover:hover {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* Button styles */
+.btn-primary {
+    background-color: #003366;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #002244;
+}
+
+/* Header styles */
+.header-shadow {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}

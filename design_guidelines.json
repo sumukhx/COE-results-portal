@@ -1,0 +1,137 @@
+{
+  "project_name": "Bennett University Controller of Examinations Portal",
+  "design_philosophy": {
+    "theme": "Professional Institutional",
+    "tone": "Authoritative, Clean, Trustworthy",
+    "core_principles": [
+      "Clarity over creativity",
+      "Function over form",
+      "Legibility is paramount",
+      "Official academic aesthetic"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Poppins, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-3xl font-semibold tracking-tight text-primary",
+      "h2": "text-2xl font-medium tracking-tight text-gray-900",
+      "h3": "text-xl font-medium text-gray-800",
+      "body": "text-base font-normal text-gray-600 leading-relaxed",
+      "small": "text-sm font-medium text-gray-500",
+      "label": "text-xs font-semibold uppercase tracking-wider text-gray-500"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#003366",
+        "foreground": "#ffffff",
+        "hover": "#002244",
+        "active": "#001a33"
+      },
+      "secondary": {
+        "DEFAULT": "#f3f4f6",
+        "foreground": "#1f2937"
+      },
+      "accent": {
+        "DEFAULT": "#eab308",
+        "foreground": "#ffffff"
+      },
+      "background": {
+        "DEFAULT": "#ffffff",
+        "muted": "#f9fafb",
+        "subtle": "#f3f4f6"
+      },
+      "border": {
+        "DEFAULT": "#e5e7eb",
+        "focus": "#003366"
+      },
+      "status": {
+        "success": "#10b981",
+        "warning": "#f59e0b",
+        "error": "#ef4444",
+        "info": "#3b82f6"
+      }
+    },
+    "usage": {
+      "header_bg": "bg-white border-b border-gray-200",
+      "sidebar_bg": "bg-gray-50 border-r border-gray-200",
+      "card_bg": "bg-white border border-gray-200 shadow-sm",
+      "input_bg": "bg-white border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+      "form": "grid grid-cols-1 gap-6 max-w-md mx-auto"
+    },
+    "spacing": {
+      "page_padding": "p-6 md:p-8 lg:p-12",
+      "card_padding": "p-6",
+      "section_gap": "gap-8"
+    },
+    "containers": {
+      "main": "max-w-7xl mx-auto w-full",
+      "narrow": "max-w-3xl mx-auto w-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-sm rounded-md px-4 py-2 text-sm font-medium transition-colors",
+      "secondary": "bg-white text-gray-700 border border-gray-300 hover:bg-gray-50 shadow-sm rounded-md px-4 py-2 text-sm font-medium transition-colors",
+      "ghost": "hover:bg-gray-100 text-gray-700 rounded-md px-3 py-2 text-sm font-medium transition-colors",
+      "danger": "bg-red-600 text-white hover:bg-red-700 shadow-sm rounded-md px-4 py-2 text-sm font-medium transition-colors"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "cards": {
+      "default": "rounded-lg border bg-card text-card-foreground shadow-sm",
+      "hover": "hover:shadow-md transition-shadow duration-200"
+    },
+    "tables": {
+      "container": "w-full overflow-hidden rounded-lg border border-gray-200",
+      "header": "bg-gray-50 border-b border-gray-200",
+      "header_cell": "px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider",
+      "row": "bg-white border-b border-gray-200 hover:bg-gray-50 transition-colors",
+      "cell": "px-6 py-4 whitespace-nowrap text-sm text-gray-700"
+    }
+  },
+  "assets": {
+    "images": {
+      "logo": "https://upload.wikimedia.org/wikipedia/en/c/cf/Bennett_University_logo.png",
+      "logo_fallback": "https://placehold.co/200x60?text=Bennett+University",
+      "login_bg": "https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "student_avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+    },
+    "icons": {
+      "library": "lucide-react"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-in-out",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+    "fade_in": "animate-in fade-in zoom-in-95 duration-300"
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons immediately.",
+    "Install 'jspdf' and 'jspdf-autotable' for the PDF download functionality.",
+    "Use the provided colors strictly. Do not deviate to teal or purple.",
+    "Ensure the result table is printable (hide non-essential elements on print).",
+    "Implement a 'Protected Route' wrapper for /dashboard, /result, and /account.",
+    "Mock the authentication: Use hardcoded credentials (User: E23CSEU0240, Pass: BU@#0240).",
+    "On the Result page, show a professional 'Statement of Grades' header.",
+    "Create a responsive sidebar or top navigation bar that persists across dashboard pages."
+  ],
+  "universal_guidelines": [
+    "Avoid gradients for backgrounds, stick to solid clean colors.",
+    "Use 1px borders for all cards and tables to maintain a crisp look.",
+    "Ensure high contrast for text (WCAG AA compliant).",
+    "Do not center text in tables (except for status badges). Align text left, numbers right.",
+    "Add 'data-testid' to all interactive elements for testing."
+  ]
+}
